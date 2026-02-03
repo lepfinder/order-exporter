@@ -4,6 +4,13 @@
 
 这是一个基于 [Playwright](https://playwright.dev/) 开发的工具，旨在帮助用户轻松抓取并导出京东（JD.com）和淘宝（Taobao.com）的订单历史数据。
 
+## 📸 项目预览
+
+| 京东订单执行 | 京东结果展示 | 淘宝结果展示 |
+| :---: | :---: | :---: |
+| ![京东执行](assets/screenshots/jd.png) | ![京东结果](assets/screenshots/jd_orders.png) | ![淘宝结果](assets/screenshots/taobao_orders.png) |
+
+
 ## 🌟 功能特性
 
 - **京东 (JD.py)**:
